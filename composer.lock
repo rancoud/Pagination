@@ -4,25 +4,25 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8ddb214ff5e3ab386532b50af004710d",
+    "content-hash": "cb1c708b2e6ad2e841d1be3b4be7338d",
     "packages": [
         {
             "name": "rancoud/security",
-            "version": "4.0.4",
+            "version": "4.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rancoud/Security.git",
-                "reference": "6aced2bc4b203f3d452143a233f231123304867d"
+                "reference": "71c1f882737a67729cce41317f5dbd8729bcb4b6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rancoud/Security/zipball/6aced2bc4b203f3d452143a233f231123304867d",
-                "reference": "6aced2bc4b203f3d452143a233f231123304867d",
+                "url": "https://api.github.com/repos/rancoud/Security/zipball/71c1f882737a67729cce41317f5dbd8729bcb4b6",
+                "reference": "71c1f882737a67729cce41317f5dbd8729bcb4b6",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "^8.4.27 || ^8.5.12 || ^8.6.0"
+                "php": "~8.4.27 || ~8.5.12 || ~8.6.0"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "3.95.1",
@@ -47,10 +47,10 @@
             "description": "Security package",
             "support": {
                 "issues": "https://github.com/rancoud/Security/issues",
-                "source": "https://github.com/rancoud/Security/tree/4.0.4"
+                "source": "https://github.com/rancoud/Security/tree/4.0.5"
             },
-            "time": "2026-10-25T13:52:59+00:00",
-            "published-time": "2026-10-25T14:05:16+00:00"
+            "time": "2026-12-14T18:38:31+00:00",
+            "published-time": "2026-12-14T18:38:56+00:00"
         }
     ],
     "packages-dev": [
